@@ -1,0 +1,10 @@
+build/
+p3/
+.mrs/
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.lst
+__pycache__/

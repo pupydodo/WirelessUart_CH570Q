@@ -1,0 +1,16 @@
+* text=auto
+*.c text eol=lf
+*.h text eol=lf
+*.S text eol=lf
+*.ld text eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.wvproj text eol=lf
+*.epro2 -text
+*.docx -text
+*.a -text
+firmware/bin/* -text
+firmware/vendor/wch/** -text
+firmware/.project text eol=crlf
+firmware/.cproject text eol=crlf
+firmware/.template text eol=crlf
